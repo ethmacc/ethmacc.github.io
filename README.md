@@ -1,2 +1,2 @@
 # ethmacc.github.io
-Portfolio website
+Portfolio website – simple HTML/CSS/JavaScript
